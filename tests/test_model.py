@@ -286,12 +286,12 @@ def test_arrival_numbers(arrival_profile):
     scenario.init_nspp = types.MethodType(init_nspp_for_testing, scenario)
 
     # run the model in multiple_reps mode
-    results = multiple_replications(scenario, n_reps=100)
+    results = multiple_replications(scenario, rc_period=60*18, n_reps=100)
     # summary results...
     mean_results = results.mean().round(2)
 
     # test
-    assert pytest.approx(mean_results["00_arrivals"], rel=0.01) == expected_patients
+    assert mean_results["00_arrivals"] == pytest.approx(expected_patients, rel=0.01)
 
 
 # In[10]:
