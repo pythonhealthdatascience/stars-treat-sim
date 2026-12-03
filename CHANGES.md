@@ -7,9 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Consistent identifier (represents all versions, resolves to latest): [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.10026326.svg)](https://doi.org/10.5281/zenodo.10026326)
 
-## v3.0.1 UNRELEASED
+## v3.1.0 UNRELEASED
 
-### Fixed
+### Changed
 
 * Thinning algorithm fixed to use candidate arrival times instead of current arrival time
 * Test for number of arrivals now uses correct run length.
