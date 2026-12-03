@@ -7,9 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Consistent identifier (represents all versions, resolves to latest): [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.10026326.svg)](https://doi.org/10.5281/zenodo.10026326)
 
-## v3.0.0 UNRELEASED
+## v3.0.1 UNRELEASED
 
-## Changed
+### Fixed
+
+* Thinning algorithm fixed to use candidate arrival times instead of current arrival time
+* Test for number of arrivals now uses correct run length.
+
+## [v3.0.0](https://github.com/pythonhealthdatascience/stars-treat-sim/releases/tag/v3.0.0) - 2026-02-11
+
+### Changed
 
 * BREAKING: dropped support for Python 3.8 and 3.9.
 * BREAKING: matplotlib>3.10 to remove internal warnings
