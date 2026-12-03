@@ -817,19 +817,25 @@ class TreatmentCentreModel:
         """
         for patient_count in itertools.count():
 
-            # this give us the index of dataframe to use
-            t = int(self.env.now // 60) % self.args.arrivals.shape[0]
-            lambda_t = self.args.arrivals["arrival_rate"].iloc[t]
-
-            # set to a large number so that at least 1 sample taken!
-            u = np.inf
 
             interarrival_time = 0.0
 
-            # reject samples if u >= lambda_t / lambda_max
-            while u >= (lambda_t / self.args.lambda_max):
+            # fix 3.0.1 candidate arrival time - TM
+            while True:
+
+                # candidate IAT and clock arrival time
                 interarrival_time += self.args.arrival_dist.sample()
+                candidate_arrival_time = self.env.now + interarrival_time
+
+                # index now candidate arrival time
+                t = int(candidate_arrival_time // 60) % self.args.arrivals.shape[0]
+
+                lambda_t = self.args.arrivals["arrival_rate"].iloc[t]
+
                 u = self.args.thinning_rng.sample()
+                
+                if u < lambda_t / self.args.lambda_max:
+                    break
 
             # iat
             yield self.env.timeout(interarrival_time)
