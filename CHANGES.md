@@ -9,6 +9,10 @@ Consistent identifier (represents all versions, resolves to latest): [![DOI](htt
 
 ## v3.1.0 UNRELEASED
 
+### Added
+
+* Co-authors added to `pyproject.toml`
+
 ### Changed
 
 * Thinning algorithm fixed to use candidate arrival times instead of current arrival time
