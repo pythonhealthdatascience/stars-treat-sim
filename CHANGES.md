@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Consistent identifier (represents all versions, resolves to latest): [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.10026326.svg)](https://doi.org/10.5281/zenodo.10026326)
 
-## v3.1.0 UNRELEASED
+## v4.0.0 UNRELEASED
 
 ### Added
 
@@ -15,7 +15,7 @@ Consistent identifier (represents all versions, resolves to latest): [![DOI](htt
 
 ### Changed
 
-* Thinning algorithm fixed to use candidate arrival times instead of current arrival time
+* BREAKING: Thinning algorithm fixed to use candidate arrival times instead of current arrival time. This means results are not backwards compatible.
 * Test for number of arrivals now uses correct run length.
 
 ## [v3.0.0](https://github.com/pythonhealthdatascience/stars-treat-sim/releases/tag/v3.0.0) - 2026-02-11
