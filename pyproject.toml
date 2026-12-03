@@ -11,6 +11,8 @@ license = "MIT"
 requires-python = ">=3.10"
 authors = [
     { name = "Thomas Monks", email = "forecast-tools@gmail.com" },
+    { name = "Alison Harper"},
+    { name = "Amy Heather"},
 ]
 classifiers = [
     "License :: OSI Approved :: MIT License",
